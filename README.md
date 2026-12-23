@@ -14,6 +14,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/research-lab.svg" width="100%" alt="Research terminal and animated neural network">
+</p>
+
+<p align="center">
   <img src="assets/header-work.svg" width="100%" alt="Featured work">
 </p>
 
@@ -24,8 +28,47 @@
   <a href="https://github.com/aryanvector/fractal-cosmos"><img src="assets/project-4.svg" width="49%" alt="fractal-cosmos: A 3D fractal universe explorer with hand gesture control."></a>
 </p>
 
+## In action
+
+<p align="center">
+  <a href="https://github.com/aryanvector/JanSansad#project-introduction-video"><img src="assets/jansansad-demo.gif" width="49%" alt="JanSansad recorded answer and evidence demo"></a>
+  <a href="https://github.com/aryanvector/corporate-decoder-agentic-rag"><img src="assets/corporate-demo.gif" width="49%" alt="Corporate Decoder recorded IT support demo"></a>
+</p>
+
+<p align="center"><a href="https://github.com/aryanvector/JanSansad#project-introduction-video">JanSansad video</a> · <a href="https://github.com/aryanvector/corporate-decoder-agentic-rag">Corporate Decoder video and source</a></p>
+
+## Under the hood
+
+<p align="center">
+  <img src="assets/jansansad-workflow.gif" width="100%" alt="JanSansad animated retrieval and source-linked answer workflow">
+</p>
+
+<p align="center">
+  <img src="assets/corporate-workflow.gif" width="100%" alt="Corporate Decoder animated agentic retrieval workflow">
+</p>
+
+<p align="center">
+  <img src="assets/cutlink-architecture.svg" width="100%" alt="CutLink architecture from short URL through Redis cache, MongoDB and asynchronous click analytics">
+</p>
+
+<p align="center">
+  <img src="assets/fractal-architecture.svg" width="100%" alt="Fractal Cosmos input and particle-rendering architecture">
+</p>
+
 <p align="center">
   <img src="assets/tools.svg" width="100%" alt="Tools I use: py, pytorch, tensorflow, opencv, sklearn, fastapi, flask, mysql, aws, kubernetes, git, vscode">
+</p>
+
+<p align="center">
+  <img src="assets/milestones.svg" width="100%" alt="Education and selected engineering milestones">
+</p>
+
+<p align="center">
+  <img src="profile/repository-orbits.svg" width="100%" alt="Animated solar system of project repositories, ordered by recent pushes and sized by repository size">
+</p>
+
+<p align="center">
+  <img src="profile/activity-monitor.svg" width="100%" alt="Recently pushed public projects and repository metrics, refreshed daily">
 </p>
 
 <p align="center">

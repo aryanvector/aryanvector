@@ -1,4 +1,4 @@
-name: Update profile city and fish
+name: Update animated profile
 
 on:
   schedule:
@@ -25,10 +25,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Repository orbits and activity monitor
+        run: python3 scripts/lab.py ${{ github.repository_owner }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/*.svg
-          git commit -m "Update profile city and fish" || exit 0
+          git commit -m "Refresh animated profile data" || exit 0
           git push
+
