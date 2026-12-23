@@ -35,9 +35,13 @@ An evidence-linked research platform for Indian parliamentary records. It combin
 
 `Python` · `FastAPI` · `Qdrant` · `Gemini` · `SQLite`
 
+![Animated JanSansad workflow: ask a parliamentary question, retrieve records, filter evidence and generate a cited answer.](assets/jansansad-workflow.gif)
+
 ### [Corporate Decoder](https://github.com/aryanvector/corporate-decoder-agentic-rag) · Agentic RAG for IT support
 
 An AI help desk that answers from company documents, displays sources and searches the web when internal evidence is insufficient.
+
+![Animated Corporate Decoder workflow: retrieve from private knowledge, grade evidence, use web search when evidence is weak, and generate an answer.](assets/corporate-workflow.gif)
 
 https://github.com/user-attachments/assets/5dd7f13d-4f55-4610-b27f-3e9af5434222
 
