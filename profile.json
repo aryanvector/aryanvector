@@ -1,0 +1,88 @@
+{
+  "username": "aryanvector",
+  "name": "Aryan Sen",
+  "accent": "#d7ff3c",
+  "roles": [
+    "AI / ML Developer",
+    "M.Tech CSE (AI)",
+    "Building with LLMs"
+  ],
+  "chips": [
+    "@aryanvector",
+    "VIT University"
+  ],
+  "headlines": [
+    "Building practical AI systems.",
+    "Retrieval, reasoning and real-world applications.",
+    "Exploring LLMs, deep learning and MLOps."
+  ],
+  "about": "I am an AI and ML developer at VIT University, building practical systems with machine learning, computer vision, generative AI and retrieval-augmented generation.",
+  "now": "exploring LLM applications and scalable AI systems.",
+  "links": [
+    {
+      "url": "https://www.linkedin.com/in/aryan1029/",
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/aryan1029"
+    },
+    {
+      "url": "https://personal-website-alpha-silk.vercel.app/",
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "My website"
+    },
+    {
+      "url": "https://medium.com/@knightking102003",
+      "kind": "guides",
+      "label": "Medium",
+      "handle": "@knightking102003"
+    },
+    {
+      "url": "https://x.com/alvaro_Aryan",
+      "kind": "x",
+      "label": "X",
+      "handle": "@alvaro_Aryan"
+    }
+  ],
+  "work_subtitle": "selected projects",
+  "projects": [
+    {
+      "language_color": "#3572A5",
+      "repo": "JanSansad",
+      "description": "Source-linked AI research for Indian parliamentary records.",
+      "language": "Python"
+    },
+    {
+      "language_color": "#DA5B0B",
+      "repo": "corporate-decoder-agentic-rag",
+      "description": "IT help desk with document retrieval, citations and web search.",
+      "language": "Jupyter Notebook"
+    },
+    {
+      "language_color": "#3178c6",
+      "repo": "CutLink",
+      "description": "URL shortener with custom aliases and click analytics.",
+      "language": "TypeScript"
+    },
+    {
+      "language_color": "#e34c26",
+      "repo": "fractal-cosmos",
+      "description": "A 3D fractal universe explorer with hand gesture control.",
+      "language": "HTML"
+    }
+  ],
+  "tools": [
+    "py",
+    "pytorch",
+    "tensorflow",
+    "opencv",
+    "sklearn",
+    "fastapi",
+    "flask",
+    "mysql",
+    "aws",
+    "kubernetes",
+    "git",
+    "vscode"
+  ]
+}
