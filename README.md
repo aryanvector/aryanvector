@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aryan1029/"><picture><source media="(max-width: 767px)" srcset="assets/link-1-mobile.svg"><img src="assets/link-1.svg" width="164" alt="LinkedIn in/aryan1029"></picture></a>
-  <a href="https://personal-website-alpha-silk.vercel.app/"><picture><source media="(max-width: 767px)" srcset="assets/link-2-mobile.svg"><img src="assets/link-2.svg" width="164" alt="Portfolio My website"></picture></a>
+  <a href="https://www.instagram.com/nvn.aryxn/"><picture><source media="(max-width: 767px)" srcset="assets/link-2-mobile.svg"><img src="assets/link-2.svg" width="164" alt="Instagram @nvn.aryxn"></picture></a>
   <a href="https://medium.com/@knightking102003"><picture><source media="(max-width: 767px)" srcset="assets/link-3-mobile.svg"><img src="assets/link-3.svg" width="164" alt="Medium @knightking102003"></picture></a>
   <a href="https://x.com/alvaro_Aryan"><picture><source media="(max-width: 767px)" srcset="assets/link-4-mobile.svg"><img src="assets/link-4.svg" width="164" alt="X @alvaro_Aryan"></picture></a>
 </p>
