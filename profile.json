@@ -53,6 +53,12 @@
       "language": "Python"
     },
     {
+      "repo": "Travel-Tourism-Customer-Support-Multi-Agent-System",
+      "description": "LangGraph agents answer travel questions with sources and human review.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
       "language_color": "#DA5B0B",
       "repo": "corporate-decoder-agentic-rag",
       "description": "IT help desk with document retrieval, citations and web search.",

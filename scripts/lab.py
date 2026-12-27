@@ -94,7 +94,7 @@ def repos_for(login, token):
     return sorted(repos,key=lambda r:r['pushed_at'] or '',reverse=True)
 
 def short_name(name):
-    return {'corporate-decoder-agentic-rag':'Corporate Decoder','-CodeBook---The-Social-Media-for-Coders':'CodeBook','personal_website-':'Portfolio','fractal-cosmos':'Fractal Cosmos'}.get(name,name)
+    return {'Travel-Tourism-Customer-Support-Multi-Agent-System':'Travel Support Agent','corporate-decoder-agentic-rag':'Corporate Decoder','-CodeBook---The-Social-Media-for-Coders':'CodeBook','personal_website-':'Portfolio','fractal-cosmos':'Fractal Cosmos'}.get(name,name)
 
 def orbit_panel(repos):
     visible=repos[:6]

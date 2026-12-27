@@ -23,9 +23,10 @@
 
 <p align="center">
   <a href="https://github.com/aryanvector/JanSansad"><picture><source media="(max-width: 767px)" srcset="assets/project-1-mobile.svg"><img src="assets/project-1.svg" width="340" alt="JanSansad: Source-linked AI research for Indian parliamentary records."></picture></a>
-  <a href="https://github.com/aryanvector/corporate-decoder-agentic-rag"><picture><source media="(max-width: 767px)" srcset="assets/project-2-mobile.svg"><img src="assets/project-2.svg" width="340" alt="corporate-decoder-agentic-rag: IT help desk with document retrieval, citations and web search."></picture></a>
-  <a href="https://github.com/aryanvector/CutLink"><picture><source media="(max-width: 767px)" srcset="assets/project-3-mobile.svg"><img src="assets/project-3.svg" width="340" alt="CutLink: URL shortener with custom aliases and click analytics."></picture></a>
-  <a href="https://github.com/aryanvector/fractal-cosmos"><picture><source media="(max-width: 767px)" srcset="assets/project-4-mobile.svg"><img src="assets/project-4.svg" width="340" alt="fractal-cosmos: A 3D fractal universe explorer with hand gesture control."></picture></a>
+  <a href="https://github.com/aryanvector/Travel-Tourism-Customer-Support-Multi-Agent-System"><picture><source media="(max-width: 767px)" srcset="assets/project-2-mobile.svg"><img src="assets/project-2.svg" width="340" alt="Travel Support Agent: LangGraph agents answer travel questions with sources and human review."></picture></a>
+  <a href="https://github.com/aryanvector/corporate-decoder-agentic-rag"><picture><source media="(max-width: 767px)" srcset="assets/project-3-mobile.svg"><img src="assets/project-3.svg" width="340" alt="corporate-decoder-agentic-rag: IT help desk with document retrieval, citations and web search."></picture></a>
+  <a href="https://github.com/aryanvector/CutLink"><picture><source media="(max-width: 767px)" srcset="assets/project-4-mobile.svg"><img src="assets/project-4.svg" width="340" alt="CutLink: URL shortener with custom aliases and click analytics."></picture></a>
+  <a href="https://github.com/aryanvector/fractal-cosmos"><picture><source media="(max-width: 767px)" srcset="assets/project-5-mobile.svg"><img src="assets/project-5.svg" width="340" alt="fractal-cosmos: A 3D fractal universe explorer with hand gesture control."></picture></a>
 </p>
 
 ## In action
