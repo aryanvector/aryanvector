@@ -44,6 +44,16 @@
   <picture><source media="(max-width: 767px)" srcset="assets/jan-workflow-mobile.svg"><img src="assets/jansansad-workflow.gif" width="100%" alt="JanSansad animated retrieval and source-linked answer workflow"></picture>
 </p>
 
+### [Travel Support Agent](https://github.com/aryanvector/Travel-Tourism-Customer-Support-Multi-Agent-System)
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/aryanvector/Travel-Tourism-Customer-Support-Multi-Agent-System/main/docs/Ateve%20Multi-Agent%20Travel%20Support%20Architecture.png"><img src="https://raw.githubusercontent.com/aryanvector/Travel-Tourism-Customer-Support-Multi-Agent-System/main/docs/Ateve%20Multi-Agent%20Travel%20Support%20Architecture.png" width="100%" alt="Travel Support Agent routing, web research, human approval and response generation"></a>
+</p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/aryanvector/Travel-Tourism-Customer-Support-Multi-Agent-System/main/docs/Travel%20Support%20Agent%20AWS%20CI_CD%20Architecture.png"><img src="https://raw.githubusercontent.com/aryanvector/Travel-Tourism-Customer-Support-Multi-Agent-System/main/docs/Travel%20Support%20Agent%20AWS%20CI_CD%20Architecture.png" width="100%" alt="Proposed AWS deployment for Travel Support Agent using GitHub Actions, Docker, Amazon ECR and EC2"></a>
+</p>
+
 <p align="center">
   <picture><source media="(max-width: 767px)" srcset="assets/corporate-workflow-mobile.svg"><img src="assets/corporate-workflow.gif" width="100%" alt="Corporate Decoder animated agentic retrieval workflow"></picture>
 </p>
